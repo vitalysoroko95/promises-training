@@ -12,9 +12,6 @@ export default ({ postData }: Context) =>
      const res = await Promise.allSettled(list.slice(i, i+maxChunkSize).map((listItem)=>postData(listItem)))  
       result.push(...res.map(res => res.status === 'fulfilled' ? res.value : res.reason))
     }
- 
-
-    console.log('res', result)
 
     return result;
   };
