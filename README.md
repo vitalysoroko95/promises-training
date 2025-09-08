@@ -103,12 +103,12 @@ Keep in mind that this classification is somewhat subjective, so YMMV and also y
 
 - Graph -> 1 to 8
 - Concrete
-  - serial
-  - parallelChain
-  - retry
-  - serialCollectErrors
-  - parallelCollectErrors
-  - parallelChunks
+  [+] serial
+  [+] parallelChain
+  [+] retry
+  [+] serialCollectErrors
+  [+] parallelCollectErrors
+  [+] parallelChunks
 
 ### Intermediate
 
